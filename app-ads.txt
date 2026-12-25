@@ -1,0 +1,3 @@
+# app-ads.txt for Midnight Struck DEV (dev.midnightstruck.bukvennyzamok)
+# Add your Yandex Advertising Network (РСЯ) publisher line below once generated in partner.yandex.ru:
+# Example: yandex.com, XXXXXX, DIRECT, ...
